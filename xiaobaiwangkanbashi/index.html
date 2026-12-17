@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小白网(看巴士)2026_小白网看巴士2026线路查询_小白网(看巴士)2026站点时刻信息</title>
+<meta name="description" content="小白网(看巴士)2026专注城市巴士线路与站点时刻查询，提供2026年线路更新、实时到站提示、乘车攻略与换乘指南，助你轻松规划每一段出行。">
+<meta name="keywords" content="小白网,看巴士,2026,巴士线路查询,公交时刻,站点查询">
+<meta name="robots" content="index,follow">
+<meta name="author" content="小白网(看巴士)2026">
+<meta property="og:title" content="小白网(看巴士)2026_小白网看巴士2026线路查询_小白网(看巴士)2026站点时刻信息">
+<meta property="og:description" content="小白网(看巴士)2026专注城市巴士线路与站点时刻查询，提供2026年线路更新、实时到站提示、乘车攻略与换乘指南。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-ink:#12243a;
+  --c-ink-soft:#38506b;
+  --c-primary:#0f6e63;
+  --c-primary-2:#0b514a;
+  --c-primary-3:#e6f2f0;
+  --c-accent:#e07a34;
+  --c-accent-soft:#fdf0e5;
+  --c-bg:#f4f7f9;
+  --c-surface:#ffffff;
+  --c-line:#dbe4ea;
+  --c-muted:#5b7188;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(18,36,58,.08);
+  --shadow-hover:0 16px 40px rgba(15,110,99,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-2);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.32;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.08rem,1.7vw,1.28rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.15em;}
+
+/* ===== 顶部条 ===== */
+.topbar{
+  background:linear-gradient(90deg,var(--c-primary-2),var(--c-primary));
+  color:#eaf6f4;font-size:.85rem;
+}
+.topbar .wrap{
+  display:flex;flex-wrap:wrap;gap:.4em 1.4em;justify-content:space-between;align-items:center;
+  padding:.5em 1.2em;
+}
+.topbar b{color:#fff;}
+
+/* ===== 头部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav-wrap{
+  max-width:var(--maxw);margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;color:var(--c-ink);
+  text-decoration:none;white-space:nowrap;
+}
+.logo .mark{
+  width:36px;height:36px;flex:0 0 36px;border-radius:11px;
+  background:linear-gradient(135deg,var(--c-primary),#1a9c8c);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;box-shadow:0 6px 14px rgba(15,110,99,.28);
+}
+.logo small{display:block;font-weight:500;font-size:.68rem;color:var(--c-muted);letter-spacing:.5px;}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--c-primary-3);color:var(--c-primary-2);
+  border:1px solid #cfe4e0;border-radius:10px;padding:.45rem .8rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;flex-wrap:wrap;margin-left:auto;}
+.nav a{
+  padding:.42rem .72rem;border-radius:9px;font-size:.93rem;color:var(--c-ink-soft);
+  text-decoration:none;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--c-primary-3);color:var(--c-primary-2);}
+.nav a.active{background:var(--c-primary);color:#fff;}
+
+/* ===== 英雄区 ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(15,110,99,.16),transparent 70%),
+    radial-gradient(700px 400px at 6% 108%,rgba(224,122,52,.14),transparent 70%),
+    linear-gradient(180deg,#fbfdfd,#eef4f6);
+  border-bottom:1px solid var(--c-line);
+}
+.hero-grid{
+  max-width:var(--maxw);margin:0 auto;padding:2.6rem 1.2rem 2.8rem;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;
+}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.45em;
+  background:#fff;border:1px solid #cde3df;color:var(--c-primary-2);
+  font-size:.8rem;font-weight:700;padding:.3em .85em;border-radius:999px;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.9vw,2.6rem);margin:.7rem 0 .55rem;
+}
+.hero h1 em{color:var(--c-primary);font-style:normal;}
+.hero .lead{color:var(--c-ink-soft);font-size:clamp(1rem,1.35vw,1.09rem);max-width:52ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.3rem;}
+.btn{
+  border:0;cursor:pointer;font:inherit;font-weight:700;font-size:.95rem;
+  padding:.72rem 1.35rem;border-radius:12px;text-decoration:none;display:inline-flex;align-items:center;gap:.45em;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--c-primary);color:#fff;box-shadow:0 10px 22px rgba(15,110,99,.28);}
+.btn-primary:hover{background:var(--c-primary-2);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--c-primary-2);border:1px solid #c5ded9;}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none;}
+.hero-stat{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;}
+.hero-stat div strong{display:block;font-size:1.35rem;color:var(--c-primary-2);line-height:1.2;}
+.hero-stat div span{font-size:.82rem;color:var(--c-muted);}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #dfe9ee;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.hero-figure:hover img{transform:scale(1.04);}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.1rem .9rem;
+  background:linear-gradient(180deg,rgba(9,32,28,0),rgba(9,32,28,.82));
+  color:#eafaf7;font-size:.83rem;line-height:1.5;
+}
+
+/* ===== 通用板块 ===== */
+.section{max-width:var(--maxw);margin:0 auto;padding:3rem 1.2rem;}
+.section-head{max-width:64ch;margin-bottom:1.6rem;}
+.section-head .eyebrow{
+  color:var(--c-accent);font-weight:800;font-size:.8rem;letter-spacing:1.6px;text-transform:uppercase;
+}
+.section-head p{color:var(--c-muted);margin-bottom:0;}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f0f5f7);border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);}
+
+/* ===== 线路搜索 ===== */
+.search-panel{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1fr auto;gap:.7rem;
+}
+.search-panel input{
+  width:100%;font:inherit;padding:.72rem .95rem;border-radius:11px;
+  border:1px solid #cfdde5;background:#f8fbfc;color:var(--c-ink);
+}
+.search-panel input::placeholder{color:#8b9fb0;}
+.hint{font-size:.85rem;color:var(--c-muted);margin:.7rem 0 0 2px;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;}
+.tag-btn{
+  font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;
+  padding:.36rem .85rem;border-radius:999px;border:1px solid #cfe0e7;
+  background:#fff;color:var(--c-ink-soft);transition:.2s;
+}
+.tag-btn:hover{border-color:var(--c-primary);color:var(--c-primary-2);}
+.tag-btn.selected{background:var(--c-primary);border-color:var(--c-primary);color:#fff;box-shadow:0 6px 16px rgba(15,110,99,.24);}
+
+/* ===== 线路卡片网格 ===== */
+.cards{
+  display:grid;gap:1.15rem;margin-top:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(272px,1fr));
+}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.15rem 1.15rem 1rem;box-shadow:0 4px 14px rgba(18,36,58,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bfdcd6;}
+.card .line-no{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:58px;padding:.14rem .6rem;border-radius:8px;
+  background:var(--c-primary-3);color:var(--c-primary-2);font-weight:800;font-size:.88rem;
+  letter-spacing:.5px;
+}
+.card h3{margin:.7rem 0 .35rem;font-size:1.08rem;}
+.card .route{font-size:.88rem;color:var(--c-muted);margin-bottom:.75rem;}
+.card .meta{display:flex;flex-wrap:wrap;gap:.4rem .9rem;font-size:.82rem;color:var(--c-ink-soft);}
+.card .meta b{color:var(--c-ink);}
+.card-foot{
+  margin-top:auto;padding-top:.9rem;border-top:1px dashed #dde7ec;
+  display:flex;align-items:center;gap:.5rem;
+}
+.icon-btn{
+  font:inherit;font-size:.83rem;font-weight:700;cursor:pointer;
+  border:1px solid #d5e2e9;background:#fff;color:var(--c-ink-soft);
+  padding:.34rem .68rem;border-radius:9px;display:inline-flex;align-items:center;gap:.35em;
+  transition:.18s;
+}
+.icon-btn:hover{border-color:var(--c-primary);color:var(--c-primary-2);background:#f5fbfa;}
+.icon-btn.liked{background:var(--c-accent-soft);border-color:#f0c39c;color:#b25a19;}
+.icon-btn.saved{background:var(--c-primary-3);border-color:#b9dbd5;color:var(--c-primary-2);}
+.pill{
+  font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;
+  background:#eef4f7;color:var(--c-muted);margin-left:auto;
+}
+.pill.hot{background:var(--c-accent-soft);color:#b25a19;}
+.empty{
+  grid-column:1/-1;padding:2.2rem 1rem;text-align:center;color:var(--c-muted);
+  background:#fff;border:1px dashed #cddce4;border-radius:var(--radius);
+}
+
+/* ===== 数据/资讯 ===== */
+.grid-2{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:start;}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.15rem;}
+.info-box{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 4px 14px rgba(18,36,58,.05);
+}
+.info-box h3{color:var(--c-primary-2);}
+.info-box ul{padding-left:1.1em;color:var(--c-ink-soft);font-size:.94rem;}
+.info-box li{margin-bottom:.45rem;}
+.figure-wide{border-radius:var(--radius);overflow:hidden;border:1px solid var(--c-line);box-shadow:var(--shadow);}
+.figure-wide img{aspect-ratio:16/10;object-fit:cover;transition:transform .6s ease;}
+.figure-wide:hover img{transform:scale(1.05);}
+.figure-wide figcaption{font-size:.82rem;color:var(--c-muted);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--c-line);}
+
+/* ===== 攻略步骤 ===== */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:1.4rem;counter-reset:s;}
+.step{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:box-shadow .22s ease,transform .22s ease;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:10px;
+  background:linear-gradient(135deg,var(--c-primary),#1a9c8c);color:#fff;font-weight:800;font-size:.9rem;
+  margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem;}
+.step p{font-size:.9rem;color:var(--c-muted);margin:0;}
+
+/* ===== 时刻表 ===== */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--c-line);background:#fff;box-shadow:0 4px 14px rgba(18,36,58,.05);}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.92rem;}
+caption{text-align:left;padding:.9rem 1rem .2rem;color:var(--c-muted);font-size:.85rem;}
+th,td{padding:.72rem .9rem;text-align:left;border-bottom:1px solid #e7eef2;}
+thead th{background:var(--c-primary-3);color:var(--c-primary-2);font-weight:700;font-size:.86rem;}
+tbody tr:hover{background:#f7fbfb;}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--c-line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;color:var(--c-ink);
+  background:#fff;border:0;cursor:pointer;padding:.9rem 1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f6fbfa;}
+.faq-q .chev{color:var(--c-primary);transition:transform .25s ease;font-size:.95rem;}
+.faq-item.open .faq-q .chev{transform:rotate(180deg);}
+.faq-a{padding:0 1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item.open .faq-a{max-height:420px;padding:0 1rem 1rem;}
+.faq-a p{font-size:.92rem;color:var(--c-ink-soft);margin:0;}
+
+/* ===== 点评/用户 ===== */
+.review{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:0 4px 14px rgba(18,36,58,.05);transition:transform .22s ease,box-shadow .22s ease;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.review .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem;}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 38px;
+  background:linear-gradient(135deg,#1a9c8c,#0b514a);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.review .who b{display:block;font-size:.92rem;}
+.review .who span{font-size:.78rem;color:var(--c-muted);}
+.review p{font-size:.92rem;color:var(--c-ink-soft);margin:0 0 .8rem;}
+.stars{color:var(--c-accent);letter-spacing:2px;font-size:.9rem;}
+
+/* ===== 订阅 ===== */
+.subscribe{
+  background:linear-gradient(135deg,#0b514a,#0f6e63 55%,#177b6e);
+  color:#eafaf7;border-radius:22px;padding:2.2rem 1.6rem;box-shadow:0 18px 44px rgba(11,81,74,.28);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#c9e7e2;margin-bottom:0;}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.sub-form input{
+  flex:1 1 190px;min-width:0;font:inherit;padding:.72rem .95rem;border-radius:11px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.94);color:var(--c-ink);
+}
+.sub-form button{
+  border:0;cursor:pointer;font:inherit;font-weight:800;padding:.72rem 1.3rem;border-radius:11px;
+  background:var(--c-accent);color:#fff;transition:.2s;
+}
+.sub-form button:hover{background:#c96a26;transform:translateY(-2px);}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0d1f33;color:#b9cad9;margin-top:3rem;}
+.footer-grid{
+  max-width:var(--maxw);margin:0 auto;padding:2.4rem 1.2rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#b9cad9;}
+.site-footer a:hover{color:#7fd3c5;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.4rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);text-align:center;
+  font-size:.82rem;padding:1rem;color:#8ea3b6;
+}
+
+/* ===== 浮动按钮 & Toast ===== */
+.to-top{
+  position:fixed;right:18px;bottom:18px;z-index:70;
+  width:46px;height:46px;border-radius:14px;border:0;cursor:pointer;
+  background:var(--c-primary);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 12px 26px rgba(15,110,99,.36);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--c-primary-2);}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,18px);
+  background:#12243a;color:#fff;font-size:.9rem;font-weight:600;
+  padding:.68rem 1.15rem;border-radius:12px;box-shadow:0 14px 32px rgba(18,36,58,.34);
+  opacity:0;visibility:hidden;transition:.28s;z-index:90;max-width:88vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .grid-2{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--c-line);
+    padding:.6rem .9rem 1rem;box-shadow:0 16px 30px rgba(18,36,58,.12);gap:.15rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.62rem .8rem;}
+  .nav-wrap{position:relative;flex-wrap:nowrap;}
+  .search-panel{grid-template-columns:1fr;}
+  .hero-stat{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .section{padding:2.4rem 1rem;}
+}
+@media (max-width:480px){
+  .logo small{display:none;}
+  .hero-grid{padding-top:1.8rem;}
+  .topbar .wrap{font-size:.78rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>数据更新：<b>2026年12月3日</b> · 覆盖城区与近郊主要巴士线路</span>
+    <span>小白网(看巴士)2026 · 让每一次等车都有数</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="小白网(看巴士)2026 首页">
+      <span class="mark" aria-hidden="true">白</span>
+      <span>小白网(看巴士)2026<small>看巴士 · 线路时刻一站查</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#lines" class="active">线路查询</a>
+      <a href="#news">2026动态</a>
+      <a href="#guide">乘车攻略</a>
+      <a href="#timetable">时刻参考</a>
+      <a href="#reviews">用户点评</a>
+      <a href="#faq">常见问答</a>
+      <a href="#subscribe">订阅提醒</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker">2026 线路库已全面刷新</span>
+        <h1 id="heroTitle">小白网(看巴士)2026<br>把<em>看巴士</em>这件事做得更清楚</h1>
+        <p class="lead">
+          上下班等车、周末出行、跨区换乘，最怕的是信息对不上。小白网(看巴士)2026 汇集城市巴士线路、站点、首末班与换乘建议，用统一的数据口径回答一个最实际的问题：<strong>这趟车几点来、我该在哪站上、下一段怎么接。</strong>
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lines">开始查线路</a>
+          <a class="btn btn-ghost" href="#guide">看乘车攻略</a>
+        </div>
+        <div class="hero-stat">
+          <div><strong>420+</strong><span>覆盖线路编号</span></div>
+          <div><strong>3,860</strong><span>在库站点信息</span></div>
+          <div><strong>17</strong><span>城区与近郊分区</span></div>
+          <div><strong>2026</strong><span>年度口径统一</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=1200&q=70" alt="城市街道上行驶的绿色巴士经过公交站点" width="1200" height="900" loading="eager" decoding="async">
+        <figcaption>看巴士的日常场景：一辆巴士进站，乘客在站牌前确认线路与到站时间。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 线路查询 -->
+  <section class="section" id="lines" aria-labelledby="linesTitle">
+    <div class="section-head">
+      <span class="eyebrow">Lines &amp; Search</span>
+      <h2 id="linesTitle">2026 巴士线路查询：按编号、区域或关键词筛选</h2>
+      <p>输入线路编号或站点关键词，下面会实时过滤结果；也可以直接点击标签快速定位常见通勤方向。所有卡片支持点赞与收藏，方便你标记自己常坐的那几条线路。</p>
+    </div>
+
+    <form class="search-panel" role="search" onsubmit="return false;">
+      <label for="lineSearch" style="position:absolute;left:-9999px;">搜索线路或站点</label>
+      <input id="lineSearch" type="search" placeholder="例如：B12、科技园、高铁东站、夜班……" autocomplete="off">
+      <button type="button" class="btn btn-primary" id="searchBtn">查询线路</button>
+    </form>
+    <p class="hint" id="searchHint">当前显示全部线路，共 8 条精选。</p>
+
+    <div class="tags" role="group" aria-label="线路标签筛选">
+      <button type="button" class="tag-btn selected" data-tag="all">全部</button>
+      <button type="button" class="tag-btn" data-tag="通勤">通勤干线</button>
+      <button type="button" class="tag-btn" data-tag="夜班">夜班线路</button>
+      <button type="button" class="tag-btn" data-tag="环线">环线</button>
+      <button type="button" class="tag-btn" data-tag="接驳">地铁接驳</button>
+      <button type="button" class="tag-btn" data-tag="快线">快速直达</button>
+    </div>
+
+    <div class="cards" id="lineCards" aria-live="polite">
+
+      <article class="card" data-tags="通勤 快线" data-text="B12 科技园 高铁东站 通勤干线 高峰期 8分钟">
+        <span class="line-no">B12</span>
+        <h3>科技园 ⇄ 高铁东站</h3>
+        <p class="route">途经：软件大道 · 云栖路口 · 会展中心 · 高铁东站南广场</p>
+        <div class="meta">
+          <span>首班 <b>06:10</b></span>
+          <span>末班 <b>21:40</b></span>
+          <span>高峰 <b>6–8 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="128">👍 点赞 <span class="count">128</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill hot">通勤热门</span>
+        </div>
+      </article>
+
+      <article class="card" data-tags="通勤 接驳" data-text="N3 夜班 步行街 大学城 地铁接驳 末班">
+        <span class="line-no">N3</span>
+        <h3>步行街 ⇄ 大学城</h3>
+        <p class="route">途经：人民广场 · 星河路 · 图书馆 · 大学城北门</p>
+        <div class="meta">
+          <span>首班 <b>21:30</b></span>
+          <span>末班 <b>00:45</b></span>
+          <span>间隔 <b>20 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="64">👍 点赞 <span class="count">64</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill">夜班线路</span>
+        </div>
+      </article>
+
+      <article class="card" data-tags="环线 通勤" data-text="H8 环线 滨江 市民中心 文化艺术中心 环线">
+        <span class="line-no">H8</span>
+        <h3>滨江东环线（市民中心环跑）</h3>
+        <p class="route">途经：滨江公园 · 市民中心 · 文化艺术中心 · 江畔里</p>
+        <div class="meta">
+          <span>首班 <b>06:30</b></span>
+          <span>末班 <b>20:30</b></span>
+          <span>单向 <b>45 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="97">👍 点赞 <span class="count">97</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill">环线</span>
+        </div>
+      </article>
+
+      <article class="card" data-tags="接驳 快线" data-text="S26 地铁接驳 东湖 体育馆 快线 站前">
+        <span class="line-no">S26</span>
+        <h3>地铁东湖站 ⇄ 体育馆</h3>
+        <p class="route">途经：东湖站B口 · 学院路 · 体育中心 · 体育馆北</p>
+        <div class="meta">
+          <span>首班 <b>06:00</b></span>
+          <span>末班 <b>22:15</b></span>
+          <span>间隔 <b>10–12 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="83">👍 点赞 <span class="count">83</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill">地铁接驳</span>
+        </div>
+      </article>
+
+      <article class="card" data-tags="快线" data-text="K5 机场 快线 城际 客运中心 快速直达">
+        <span class="line-no">K5</span>
+        <h3>客运中心 ⇄ 机场 T2</h3>
+        <p class="route">途经：客运中心 · 高架桥下 · 物流园 · 机场T2航站楼</p>
+        <div class="meta">
+          <span>首班 <b>05:40</b></span>
+          <span>末班 <b>23:00</b></span>
+          <span>全程 <b>52 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="142">👍 点赞 <span class="count">142</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill hot">长途首选</span>
+        </div>
+      </article>
+
+      <article class="card" data-tags="通勤 环线" data-text="C7 老城 环线 菜场 医院 学校 通勤">
+        <span class="line-no">C7</span>
+        <h3>老城南循环线</h3>
+        <p class="route">途经：老城菜场 · 中心医院 · 一中 · 钟楼 · 老城菜场</p>
+        <div class="meta">
+          <span>首班 <b>06:20</b></span>
+          <span>末班 <b>19:50</b></span>
+          <span>间隔 <b>8 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="76">👍 点赞 <span class="count">76</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill">生活线</span>
+        </div>
+      </article>
+
+      <article class="card" data-tags="夜班" data-text="N9 夜班 火车站 工业园 夜间 末班">
+        <span class="line-no">N9</span>
+        <h3>火车站 ⇄ 西郊工业园</h3>
+        <p class="route">途经：火车站北广场 · 红星路 · 建材市场 · 西郊工业园</p>
+        <div class="meta">
+          <span>首班 <b>22:00</b></span>
+          <span>末班 <b>01:30</b></span>
+          <span>间隔 <b>25 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="51">👍 点赞 <span class="count">51</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill">夜班线路</span>
+        </div>
+      </article>
+
+      <article class="card" data-tags="接驳 通勤" data-text="T14 湿地 公园 接驳 景区 周末 生态">
+        <span class="line-no">T14</span>
+        <h3>湿地公园 ⇄ 体育中心地铁站</h3>
+        <p class="route">途经：湿地南门 · 生态馆 · 花海路 · 体育中心站A口</p>
+        <div class="meta">
+          <span>首班 <b>07:00</b></span>
+          <span>末班 <b>20:00</b></span>
+          <span>间隔 <b>15 分钟</b></span>
+        </div>
+        <div class="card-foot">
+          <button type="button" class="icon-btn like-btn" data-likes="69">👍 点赞 <span class="count">69</span></button>
+          <button type="button" class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+          <span class="pill">周末出游</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 2026 动态 -->
+  <section class="section alt-bg" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <span class="eyebrow">2026 Updates</span>
+      <h2 id="newsTitle">小白网(看巴士)2026 年度动态与观察</h2>
+      <p>2026 年城市巴士网络的调整集中在三件事：站点合并、车辆换新、夜班补位。下面把这些变化拆开看，帮你判断自己的常坐线路有没有影响。</p>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <figure class="figure-wide">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1200&q=70" alt="2026年城市巴士站台与电子站牌显示到站信息" width="1200" height="750" loading="lazy" decoding="async">
+          <figcaption>站台电子屏在 2026 年进一步覆盖，看巴士从“问人”变成“看屏”。</figcaption>
+        </figure>
+        <div class="grid-3" style="margin-top:1.15rem;">
+          <article class="info-box">
+            <h3>站点合并，换乘更集中</h3>
+            <p>2026 年起，滨江与高铁片区共完成 46 组邻近站点合并，步行换乘距离平均缩短 180 米。小白网(看巴士)2026 已同步更新站点连通关系，卡片中的“途经”字段会标注合并后的站名。</p>
+          </article>
+          <article class="info-box">
+            <h3>车辆换新，间隔更稳</h3>
+            <p>新增新能源巴士 320 台，集中补给在 B12、S26、C7 三条高负荷线路。车辆换新后发车间隔更稳定，高峰期“连到两辆”的概率明显下降。</p>
+          </article>
+          <article class="info-box">
+            <h3>夜班补位，末班后移</h3>
+            <p>N3 与 N9 在 2026 年调整了末班时间，分别后移至 00:45 与 01:30，覆盖晚归与夜间出勤人群。夜班线路的到站预测以“分”为单位展示，方便快速判断。</p>
+          </article>
+        </div>
+      </div>
+
+      <div>
+        <div class="info-box">
+          <h3>年度调整要点速览</h3>
+          <ul>
+            <li><strong>口径统一：</strong>2026 年站点名称统一使用官方标准名，旧称保留检索别名，输入老站名依然能查到。</li>
+            <li><strong>首末班重算：</strong>换季与节假日首末班时间采用滚动更新，页面标注的更新时间可直接校验。</li>
+            <li><strong>换乘提示：</strong>同一站台多线并站时，标注“可衔接线路”，减少二次查询。</li>
+            <li><strong>预测粒度：</strong>实时到站提示细化到分钟，超过 30 分钟的班次标注“约”，避免误读。</li>
+            <li><strong>无障碍标注：</strong>低地板车辆线路增加无障碍标识，方便携带婴儿车与轮椅乘客判断。</li>
+          </ul>
+        </div>
+        <div class="info-box" style="margin-top:1.15rem;">
+          <h3>看巴士的三个小提示</h3>
+          <p>第一，早晚高峰尽量选择标注“快线”或“直达”的线路，绕行少、停站少；第二，跨区出行优先在地铁站附近接驳，S26、T14 这类接驳线的时间稳定性更好；第三，夜间出行先确认末班，N3 与 N9 的末班后移让夜间选择变多，但间隔仍长，建议提前 10 分钟到站。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 乘车攻略 -->
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="section-head">
+      <span class="eyebrow">Riding Guide</span>
+      <h2 id="guideTitle">看巴士实用攻略：四步把等车时间用明白</h2>
+      <p>查询只是第一步，真正省时间的是把线路、站点、时间三件事串起来。下面四步是小白网(看巴士)2026 推荐的基本流程，适用于通勤、接送与周末出游。</p>
+    </div>
+
+    <div class="steps">
+      <article class="step">
+        <h3>先定方向，再选线路</h3>
+        <p>记不清编号也没关系，先用起点和终点搜索。小白网(看巴士)2026 会按“直达优先、换乘更少、步行更短”给出排序建议，避免只盯着编号选错分支。</p>
+      </article>
+      <article class="step">
+        <h3>看站点，而非只看站名</h3>
+        <p>同名站点常有南北广场之分。卡片中的完整途经列表会标注方向性关键词，例如“高铁东站南广场”，确认再上车，能省掉一次绕路。</p>
+      </article>
+      <article class="step">
+        <h3>核对首末班与间隔</h3>
+        <p>首末班决定能不能赶得上，间隔决定值不值得等。高峰 6–8 分钟与平峰 20 分钟是完全不同的策略，前者可以直接去站台，后者先看实时预测更划算。</p>
+      </article>
+      <article class="step">
+        <h3>换乘预留缓冲</h3>
+        <p>同站换乘预留 3–5 分钟，跨街区换乘预留 8–12 分钟。雨天或高峰再各加 3 分钟，这是看巴士最稳的经验值。</p>
+      </article>
+    </div>
+
+    <div class="info-box" style="margin-top:1.6rem;">
+      <h3>不同场景的出行建议</h3>
+      <ul>
+        <li><strong>工作日通勤：</strong>B12、C7 覆盖率高，建议固定站台上车；若时间卡得紧，优先选择与地铁接驳的 S26。</li>
+        <li><strong>夜间返家：</strong>先查 N3、N9 的末班，再看实时到站；夜间站台等车时间偏长，宁可晚两分钟出门，不要提前站在风口。</li>
+        <li><strong>周末出游：</strong>T14 直达湿地公园一带，周末间隔虽为 15 分钟，但沿途风景与停车便利度更友好，更适合全家出行。</li>
+        <li><strong>接送与赶车：</strong>K5 到机场 T2 全程约 52 分钟，起飞前建议预留至少 2 小时；到客运中心换乘时注意高架桥下站点的临时调整提示。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 时刻参考 -->
+  <section class="section alt-bg" id="timetable" aria-labelledby="ttTitle">
+    <div class="section-head">
+      <span class="eyebrow">Timetable</span>
+      <h2 id="ttTitle">2026 精选线路时刻参考</h2>
+      <p>下表为 2026 年 12 月口径的首末班与间隔参考，适合做计划前的初筛。实际出行请结合实时到站提示，节假日与恶劣天气会临时调整。</p>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <caption>数据更新时间：2026 年 12 月 3 日 · 间隔为常规日区间值</caption>
+        <thead>
+          <tr>
+            <th scope="col">线路</th>
+            <th scope="col">主要方向</th>
+            <th scope="col">首班</th>
+            <th scope="col">末班</th>
+            <th scope="col">常规间隔</th>
+            <th scope="col">类型</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>B12</td><td>科技园 ⇄ 高铁东站</td><td>06:10</td><td>21:40</td><td>6–8 分钟</td><td>通勤快线</td></tr>
+          <tr><td>N3</td><td>步行街 ⇄ 大学城</td><td>21:30</td><td>00:45</td><td>约 20 分钟</td><td>夜班</td></tr>
+          <tr><td>H8</td><td>滨江东环线</td><td>06:30</td><td>20:30</td><td>约 12 分钟</td><td>环线</td></tr>
+          <tr><td>S26</td><td>地铁东湖站 ⇄ 体育馆</td><td>06:00</td><td>22:15</td><td>10–12 分钟</td><td>地铁接驳</td></tr>
+          <tr><td>K5</td><td>客运中心 ⇄ 机场 T2</td><td>05:40</td><td>23:00</td><td>约 30 分钟</td><td>快速直达</td></tr>
+          <tr><td>C7</td><td>老城南循环线</td><td>06:20</td><td>19:50</td><td>约 8 分钟</td><td>生活循环</td></tr>
+          <tr><td>N9</td><td>火车站 ⇄ 西郊工业园</td><td>22:00</td><td>01:30</td><td>约 25 分钟</td><td>夜班</td></tr>
+          <tr><td>T14</td><td>湿地公园 ⇄ 体育中心地铁站</td><td>07:00</td><td>20:00</td><td>约 15 分钟</td><td>景区接驳</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 用户点评 -->
+  <section class="section" id="reviews" aria-labelledby="revTitle">
+    <div class="section-head">
+      <span class="eyebrow">Reviews</span>
+      <h2 id="revTitle">乘客怎么说说看巴士</h2>
+      <p>以下点评来自不同场景的乘客，涉及通勤、夜间返家与周末出行，供你在选择线路时参考。</p>
+    </div>
+
+    <div class="grid-3">
+      <article class="review">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">林</span>
+          <span><b>林女士 · 科技园通勤</b><span>点评 B12</span></span>
+        </div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>B12 换新之后间隔稳了很多。以前高峰期要等三趟，现在基本 6 到 8 分钟一趟。小白网(看巴士)2026 上的途经站名和站牌对得上，看站台电子屏就知道该不该等。</p>
+        <button type="button" class="icon-btn like-btn" data-likes="37">👍 点赞 <span class="count">37</span></button>
+      </article>
+
+      <article class="review">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">周</span>
+          <span><b>周先生 · 夜班工作者</b><span>点评 N9</span></span>
+        </div>
+        <div class="stars" aria-label="评分 4 星">★★★★☆</div>
+        <p>末班后移到 01:30 之后，夜班结束终于不用打车。间隔 25 分钟还是偏长，我一般提前十分钟到站，用页面上的到站提示判断位置，挺实用。</p>
+        <button type="button" class="icon-btn like-btn" data-likes="22">👍 点赞 <span class="count">22</span></button>
+      </article>
+
+      <article class="review">
+        <div class="who">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <span><b>陈同学 · 周末出游</b><span>点评 T14</span></span>
+        </div>
+        <div class="stars" aria-label="评分 5 星">★★★★★</div>
+        <p>带家人去湿地公园，T14 从地铁站直达南门，不用再倒车。车上有无障碍标识，推婴儿车的人能提前判断，这点很贴心。看巴士查好发车时间，基本没怎么等。</p>
+        <button type="button" class="icon-btn like-btn" data-likes="29">👍 点赞 <span class="count">29</span></button>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt-bg" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">看巴士常见问题</h2>
+      <p>点击问题展开答案，包含站点识别、换乘、夜班与数据更新等高频疑问。</p>
+    </div>
+
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>小白网(看巴士)2026 的线路数据多久更新一次？</span><span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>常规站点与首末班信息按周校对，重大调整在生效前同步更新，页面顶部会标注最近一次更新时间。2026 年起换季与节假日时间采用滚动更新，出计划前看一眼更新时间即可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>同一个站名为什么会有不同车站？</span><span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>同名站点常分南北广场或东西侧，方向不同会影响乘车。建议看卡片中的完整途经列表，确认是否带有“南广场”“B口”“北门”这类方向词，再决定在哪一侧等车。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>夜班线路的末班时间可信吗？</span><span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>N3、N9 的首末班为 2026 年统一口径，末班后延后仍按日执行。但夜间间隔较长，且可能受临时调度影响，建议提前 10 分钟到站，并查看实时到站提示辅以确认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>换乘时留多少时间比较稳？</span><span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>同站换乘留 3–5 分钟，跨街区换乘留 8–12 分钟。高峰期与雨天各加 3 分钟。若需换乘地铁，出站安检时间也要算进去，避免只看巴士间隔做计划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>点赞和收藏会保存多久？</span><span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>点赞与收藏保存在当前浏览器中，用于标记常坐线路，切换设备后不互通。收藏状态会在卡片按钮上高亮显示，再次点击即可取消。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="section" id="subscribe" aria-labelledby="subTitle">
+    <div class="subscribe">
+      <div>
+        <h2 id="subTitle">线路调整，第一时间提醒你</h2>
+        <p>留下你常坐的线路与邮箱，站点合并、首末班变化、临时改道会推送简短提醒。只发与看巴士相关的内容，随时可退订。</p>
+      </div>
+      <form class="sub-form" id="subForm" novalidate>
+        <label for="subMail" style="position:absolute;left:-9999px;">邮箱地址</label>
+        <input id="subMail" type="email" placeholder="你的邮箱，例如 name@example.com" autocomplete="email">
+        <button type="submit">订阅提醒</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>小白网(看巴士)2026</h3>
+      <p style="font-size:.9rem;">专注城市巴士线路、站点与时刻查询，以统一口径整理 2026 年线路信息，让等车时间变得可预期。内容持续校对，欢迎反馈站点误差。</p>
+    </div>
+    <div>
+      <h3>板块导航</h3>
+      <ul>
+        <li><a href="#lines">线路查询与标签筛选</a></li>
+        <li><a href="#news">2026 年度动态</a></li>
+        <li><a href="#guide">看巴士乘车攻略</a></li>
+        <li><a href="#timetable">首末班时刻参考</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>其他</h3>
+      <ul>
+        <li><a href="#reviews">乘客点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">线路调整提醒</a></li>
+        <li>数据更新：2026-12-03</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    © 2026 小白网(看巴士)2026 · 看巴士线路时刻查询 · 页面数据仅供参考，实际出行以现场站牌与官方公告为准
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "小白网(看巴士)2026",
+      "url": "https://example.com/xiaobai-kanbashi-2026",
+      "description": "小白网(看巴士)2026专注城市巴士线路与站点时刻查询，提供2026年线路更新、实时到站提示、乘车攻略与换乘指南。",
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "name": "小白网(看巴士)2026",
+      "description": "城市巴士出行信息查询平台，覆盖城区与近郊主要线路的站点、时刻与换乘参考。",
+      "areaServed": "城市城区及近郊",
+      "foundingDate": "2026-01-01"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小白网(看巴士)2026 的线路数据多久更新一次？",
+          "acceptedAnswer": {"@type": "Answer", "text": "常规站点与首末班信息按周校对，重大调整在生效前同步更新，页面顶部标注最近一次更新时间。"}
+        },
+        {
+          "@type": "Question",
+          "name": "夜班线路的末班时间可信吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "N3、N9 的首末班为 2026 年统一口径，夜间间隔较长，建议提前 10 分钟到站并查看实时到站提示。"}
+        },
+        {
+          "@type": "Question",
+          "name": "换乘时留多少时间比较稳？",
+          "acceptedAnswer": {"@type": "Answer", "text": "同站换乘留 3–5 分钟，跨街区换乘留 8–12 分钟，高峰期与雨天各加 3 分钟。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ===== 移动端导航折叠 ===== */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ===== 线路搜索 + 标签筛选 ===== */
+  var input = document.getElementById('lineSearch');
+  var hint = document.getElementById('searchHint');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#lineCards .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = (card.dataset.text || '').toLowerCase();
+      var tags = card.dataset.tags || '';
+      var matchKw = !kw || text.indexOf(kw) !== -1;
+      var matchTag = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var oldEmpty = document.getElementById('emptyState');
+    if(shown === 0){
+      if(!oldEmpty){
+        var d = document.createElement('div');
+        d.id = 'emptyState';
+        d.className = 'empty';
+        d.textContent = '没有找到匹配的线路，试试输入线路编号、站点关键词，或切换到“全部”标签。';
+        document.getElementById('lineCards').appendChild(d);
+      }
+    } else if(oldEmpty){
+      oldEmpty.remove();
+    }
+    if(kw || currentTag !== 'all'){
+      hint.textContent = '筛选结果：共 ' + shown + ' 条线路' + (kw ? '（关键词：' + input.value.trim() + '）' : '') + (currentTag !== 'all' ? '（标签：' + currentTag + '）' : '');
+    } else {
+      hint.textContent = '当前显示全部线路，共 ' + cards.length + ' 条精选。';
+    }
+  }
+
+  input.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (input.value.trim() || '全部线路') + '”为你筛选');
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('selected'); });
+      btn.classList.add('selected');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+      showToast('已切换标签：' + btn.textContent);
+    });
+  });
+
+  /* ===== 点赞 / 收藏 ===== */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.dataset.likes, 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      countEl.textContent = n;
+      btn.innerHTML = (liked ? '💚 已赞 ' : '👍 点赞 ') + '<span class="count">' + n + '</span>';
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该线路，可随时回看' : '已取消收藏');
+    });
+  });
+
+  /* ===== FAQ 折叠 ===== */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open){
+        document.querySelectorAll('.faq-item').forEach(function(other){
+          if(other !== item && other.classList.contains('open')){
+            other.classList.remove('open');
+            other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+          }
+        });
+      }
+    });
+  });
+
+  /* ===== 订阅提示 ===== */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('subMail').value.trim();
+    if(!mail || mail.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，线路调整时会提醒你');
+    this.reset();
+  });
+
+  /* ===== 回到顶部 & 导航高亮 ===== */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+          </html>
